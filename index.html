@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Personal portfolio website showcasing skills, projects and contact information.">
+
+    <title>Your Name — Personal Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#home" class="logo">YN<span>.</span></a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="theme-toggle" id="themeToggle"
+                    aria-label="Switch color theme">
+                <span id="themeIcon">Dark</span>
+            </button>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+
+            <div class="hero-content reveal">
+
+                <p class="eyebrow">
+                    PORTFOLIO / 2026
+                </p>
+
+                <p class="hero-intro">
+                    Hello, I'm
+                </p>
+
+                <h1>
+                    Your<br>
+                    <span>Name.</span>
+                </h1>
+
+                <div class="hero-bottom">
+                    <p class="hero-role">
+                        [Your Role / CS Student]
+                    </p>
+
+                    <a href="#about" class="text-link">
+                        Discover my work
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-image reveal">
+                <img src="photo.jpg"
+                     alt="Portrait of Your Name">
+
+                <p class="image-caption">
+                    Based in India · Available for opportunities
+                </p>
+            </div>
+
+            <div class="hero-index">
+                <span>01 — INTRODUCTION</span>
+                <span>SCROLL TO EXPLORE ↓</span>
+            </div>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+
+            <div class="section-label reveal">
+                <span>01 / ABOUT</span>
+                <span>A LITTLE INTRODUCTION</span>
+            </div>
+
+            <div class="about-content reveal">
+
+                <h2>
+                    A little about
+                    <span>me.</span>
+                </h2>
+
+                <div class="about-description">
+
+                    <p>
+                        [Write 2–3 lines about yourself here.
+                        Introduce your background, what you study,
+                        and the kind of work you enjoy creating.]
+                    </p>
+
+                    <p>
+                        [Add another sentence about your interests,
+                        learning journey, or professional goals.]
+                    </p>
+
+                    <a href="#contact" class="text-link">
+                        Let's connect
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Skills Section -->
+        <section class="skills section" id="skills">
+
+            <div class="section-label reveal">
+                <span>02 / SKILLS</span>
+                <span>TOOLS & TECHNOLOGIES</span>
+            </div>
+
+            <div class="skills-content reveal">
+
+                <h2>
+                    Things I<br>
+                    <span>work with.</span>
+                </h2>
+
+                <div class="skill-groups">
+
+                    <div class="skill-group">
+                        <h3>Development</h3>
+                        <p>HTML</p>
+                        <p>CSS</p>
+                        <p>JavaScript</p>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3>Programming</h3>
+                        <p>Python</p>
+                        <p>Java</p>
+                        <p>C Programming</p>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3>Tools & Database</h3>
+                        <p>Git & GitHub</p>
+                        <p>VS Code</p>
+                        <p>SQL</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Projects Section -->
+        <section class="projects section" id="projects">
+
+            <div class="section-label reveal">
+                <span>03 / SELECTED WORK</span>
+                <span>PROJECTS & EXPERIMENTS</span>
+            </div>
+
+            <div class="projects-heading reveal">
+
+                <h2>
+                    Work in<br>
+                    <span>progress.</span>
+                </h2>
+
+                <p>
+                    A selection of projects I've worked on
+                    and ideas I've explored.
+                </p>
+
+            </div>
+
+
+            <div class="project-list">
+
+                <!-- Project 01 -->
+                <article class="project-row reveal">
+
+                    <span class="project-number">01</span>
+
+                    <div class="project-info">
+                        <h3>[Project One Name]</h3>
+
+                        <p>
+                            [Write a short description of your first
+                            project and explain what it does.]
+                        </p>
+                    </div>
+
+                    <a href="https://github.com/yourusername/project-one"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link"
+                       aria-label="View Project One on GitHub">
+                        View project ↗
+                    </a>
+
+                </article>
+
+
+                <!-- Project 02 -->
+                <article class="project-row reveal">
+
+                    <span class="project-number">02</span>
+
+                    <div class="project-info">
+                        <h3>[Project Two Name]</h3>
+
+                        <p>
+                            [Write a short description of your second
+                            project and explain its main features.]
+                        </p>
+                    </div>
+
+                    <a href="https://github.com/yourusername/project-two"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link"
+                       aria-label="View Project Two on GitHub">
+                        View project ↗
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+
+            <div class="section-label reveal">
+                <span>04 / CONTACT</span>
+                <span>GET IN TOUCH</span>
+            </div>
+
+            <div class="contact-content reveal">
+
+                <p class="eyebrow">
+                    HAVE A PROJECT IN MIND?
+                </p>
+
+                <h2>
+                    Let's start<br>
+                    a <span>conversation.</span>
+                </h2>
+
+                <a href="mailto:your.email@example.com"
+                   class="email-link">
+                    your.email@example.com ↗
+                </a>
+
+            </div>
+
+            <div class="social-links reveal">
+
+                <a href="https://www.linkedin.com/in/yourusername/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    LinkedIn ↗
+                </a>
+
+                <a href="https://github.com/yourusername"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    GitHub ↗
+                </a>
+
+                <a href="mailto:your.email@example.com">
+                    Email ↗
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <a href="#home" class="logo">
+            YN<span>.</span>
+        </a>
+
+        <p>
+            Designed with intention.
+        </p>
+
+        <p>
+            © <span id="year"></span> Your Name
+        </p>
+
+    </footer>
+
+</body>
+</html>
